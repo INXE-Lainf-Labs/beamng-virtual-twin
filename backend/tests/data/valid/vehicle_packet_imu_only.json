@@ -1,0 +1,2 @@
+{"session_id": "session_001", "vehicle_id": "vehicle_001", "sequence": 7,
+ "imu": {"timestamp": 1794950000200, "accelerometer": {"x": 0.1, "y": -0.2, "z": 9.79}, "gyroscope": {"x": 0.0, "y": 0.0, "z": -0.05}}}
