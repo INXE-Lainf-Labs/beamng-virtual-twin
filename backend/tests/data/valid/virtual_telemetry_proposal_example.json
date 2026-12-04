@@ -1,0 +1,15 @@
+{
+  "type": "virtual_telemetry",
+  "session_id": "session_001",
+  "sequence": 1250,
+  "simulation_time": 12.50,
+  "wall_time": 1794950000135,
+  "vehicle_state": {
+    "position": {"x": 125.2, "y": 82.0, "z": 0.4},
+    "orientation": {"yaw": 1.23, "pitch": 0.01, "roll": 0.02},
+    "velocity": {"x": 14.7, "y": 1.5, "z": 0.0},
+    "acceleration": {"longitudinal": 0.42, "lateral": 1.15},
+    "yaw_rate": 0.17
+  },
+  "controls_applied": {"steering": 0.12, "throttle": 0.35, "brake": 0.0}
+}

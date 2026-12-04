@@ -1,0 +1,24 @@
+{
+  "session_id": "session_001",
+  "vehicle_id": "vehicle_001",
+  "sequence": 1250,
+  "gps": {
+    "timestamp": 1794950000125,
+    "latitude": -23.55052,
+    "longitude": -46.63331,
+    "speed": 15.2,
+    "heading": 120.5,
+    "horizontal_accuracy": 3.0
+  },
+  "imu": {
+    "timestamp": 1794950000120,
+    "accelerometer": {"x": 0.45, "y": 1.20, "z": 9.81},
+    "gyroscope": {"x": 0.01, "y": 0.02, "z": 0.18}
+  },
+  "obd": {
+    "timestamp": 1794950000115,
+    "speed": 15.0,
+    "rpm": 3200,
+    "throttle_position": 35
+  }
+}

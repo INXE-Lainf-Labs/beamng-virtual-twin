@@ -1,0 +1,9 @@
+{
+  "type": "control_command",
+  "session_id": "session_001",
+  "sequence": 1250,
+  "reference_timestamp": 1794950000125,
+  "valid_until": 1794950000225,
+  "simulation_dt": 0.01,
+  "control": {"steering": 0.12, "throttle": 0.35, "brake": 0.0}
+}

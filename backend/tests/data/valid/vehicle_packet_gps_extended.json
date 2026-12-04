@@ -1,0 +1,3 @@
+{"session_id": "session_001", "vehicle_id": "vehicle_001", "sequence": 9,
+ "gps": {"timestamp": 1794950000300, "latitude": -22.8597, "longitude": -43.2302, "altitude": 12.5,
+         "speed": 10.0, "heading": 0.0, "horizontal_accuracy": 4.0, "speed_accuracy": 0.3}}
